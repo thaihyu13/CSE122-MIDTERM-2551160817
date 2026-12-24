@@ -139,14 +139,11 @@ document.getElementById("clearCart").addEventListener("click", function () {
     box.textContent = "";
     box.className = "order-message";
 });
-
 document.getElementById("checkoutForm").addEventListener("submit", function (event) {
     event.preventDefault();
-
     const fullname = document.getElementById("fullname").value.trim();
     const email = document.getElementById("email").value.trim();
     const phone = document.getElementById("phone").value.trim();
-
     if (cart.length === 0) {
         showOrderMessage("Giỏ hàng đang trống. Vui lòng thêm sản phẩm trước khi đặt hàng.", "error");
         return;
@@ -163,7 +160,6 @@ document.getElementById("checkoutForm").addEventListener("submit", function (eve
         showOrderMessage("Số điện thoại phải gồm đúng 10 chữ số.", "error");
         return;
     }
-
     showOrderMessage("Đặt hàng thành công! Cảm ơn bạn đã mua sắm tại TechStore.", "success");
     cart = [];
     renderCart();
