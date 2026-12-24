@@ -125,14 +125,12 @@ function isValidEmail(email) {
 function isValidPhone(phone) {
     return /^\d{10}$/.test(phone);
 }
-
 document.querySelectorAll(".add-cart-btn").forEach(button => {
     button.addEventListener("click", function () {
         const id = Number(this.dataset.id);
         addToCart(id);
     });
 });
-
 document.getElementById("clearCart").addEventListener("click", function () {
     clearCart();
     const box = document.getElementById("orderMessage");
